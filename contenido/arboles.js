@@ -1622,6 +1622,10 @@ const ARBOLES = {
         +
 
         "<br><br><img src='./image/Im16.png' style='max-width:100%; height:auto; border-radius:12px; margin: 10px 0;'>"
+
+        +
+
+        "<span class='cita-biblio-img'>Lu, Y., Zhang, W., Zhao, B., & Liu, Y. (2022). Vertical Control of a Severe Hyperdivergent Skeletal Class II Malocclusion with Steep Posterior Occlusal Plane in a Camouflage Case. Medicina (Kaunas, Lithuania), 58(9), 1217. https://doi.org/10.3390/medicina58091217</span>"
         
         ,
 
